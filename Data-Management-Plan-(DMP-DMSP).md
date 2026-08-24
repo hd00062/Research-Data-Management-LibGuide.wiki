@@ -36,7 +36,22 @@ When creating your proposal on the NSF portal, the system will look at the chose
 **Misconceptions of when to add a new category** 
 * Each dataset or data type **DOES NOT** receive its own category.
 * It IS sufficient enough to specify each high-level category. 
-* Categories should only be created when data types require different management strategies, sharing rules, and/or retention timelines.
+* Categories should only be created when data types require different management strategies, sharing rules, and/or retention timelines. 
+
+# DMP Guide to NIH 
+
+As of May 2026, NIH had updated their DMP guide from a narrative-based questionnaire to a structured-based compliance. 
+
+<img width="1930" height="1080" alt="1" src="https://github.com/user-attachments/assets/e2725d12-2b04-467f-993f-af6ac1d28f8d" /> 
+
+<img width="1930" height="1080" alt="2" src="https://github.com/user-attachments/assets/28402573-775f-4cc4-9842-c9c064885690" />
+
+<img width="1930" height="1080" alt="3" src="https://github.com/user-attachments/assets/654078fe-0ed1-4280-80a9-79cfae5f4532" />
+
+<img width="1930" height="1080" alt="4" src="https://github.com/user-attachments/assets/6e69d418-41a1-4bb4-9261-819718b3339e" />
+
+<img width="1930" height="1080" alt="5" src="https://github.com/user-attachments/assets/40485f85-37c6-466b-ba9c-e04c71aaa026" />
+
 
 
 
