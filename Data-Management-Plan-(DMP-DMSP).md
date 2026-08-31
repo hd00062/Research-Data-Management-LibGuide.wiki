@@ -42,26 +42,26 @@ When creating your proposal on the NSF portal, the system will look at the chose
 
 As of May 2026, NIH had updated their DMP guide from a narrative-based questionnaire to a structured-based compliance. 
 
-<img width="2000" height="1080" alt="1" src="https://github.com/user-attachments/assets/e2725d12-2b04-467f-993f-af6ac1d28f8d" /> 
+<img width="700" height="500" alt="1" src="https://github.com/user-attachments/assets/e2725d12-2b04-467f-993f-af6ac1d28f8d" /> 
 
-<img width="2000" height="1080" alt="2" src="https://github.com/user-attachments/assets/28402573-775f-4cc4-9842-c9c064885690" />
+<img width="700" height="500" alt="2" src="https://github.com/user-attachments/assets/28402573-775f-4cc4-9842-c9c064885690" />
 
-<img width="2000" height="1080" alt="3" src="https://github.com/user-attachments/assets/654078fe-0ed1-4280-80a9-79cfae5f4532" />
+<img width="700" height="500" alt="3" src="https://github.com/user-attachments/assets/654078fe-0ed1-4280-80a9-79cfae5f4532" />
 
-<img width="2000" height="1080" alt="4" src="https://github.com/user-attachments/assets/6e69d418-41a1-4bb4-9261-819718b3339e" />
+<img width="700" height="500" alt="4" src="https://github.com/user-attachments/assets/6e69d418-41a1-4bb4-9261-819718b3339e" />
 
-<img width="2000" height="1080" alt="5" src="https://github.com/user-attachments/assets/40485f85-37c6-466b-ba9c-e04c71aaa026" /> 
+<img width="700" height="500" alt="5" src="https://github.com/user-attachments/assets/40485f85-37c6-466b-ba9c-e04c71aaa026" /> 
 
 
 # DMP Guide to NSF 
-<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/7f622547-5bc1-4e2c-8f85-2e4c3ffc5847" />
-<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/ced297b5-93fa-4736-a227-eeff7cdf778b" />
-<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/72769f65-f21d-4c2a-adaf-c271ca731dff" />
-<img width="1920" height="1080" alt="4" src="https://github.com/user-attachments/assets/1a7abcb4-050b-4076-89a0-97e065a0d9d8" />
-<img width="1920" height="1080" alt="5" src="https://github.com/user-attachments/assets/8e0a45bd-7574-4f7c-a533-a538cb85c224" />
-<img width="1920" height="1080" alt="6" src="https://github.com/user-attachments/assets/7f1d59f4-c569-4bd9-ad62-38656cb3c776" />
-<img width="1920" height="1080" alt="7" src="https://github.com/user-attachments/assets/f422bb18-ae29-46a8-b703-85116844f8dd" />
-<img width="1920" height="1080" alt="8" src="https://github.com/user-attachments/assets/0cc48168-0676-4837-b647-b7cff9555abd" />
+<img width="700" height="500" alt="1" src="https://github.com/user-attachments/assets/7f622547-5bc1-4e2c-8f85-2e4c3ffc5847" />
+<img width="700" height="500" alt="2" src="https://github.com/user-attachments/assets/ced297b5-93fa-4736-a227-eeff7cdf778b" />
+<img width="700" height="500" alt="3" src="https://github.com/user-attachments/assets/72769f65-f21d-4c2a-adaf-c271ca731dff" />
+<img width="700" height="500" alt="4" src="https://github.com/user-attachments/assets/1a7abcb4-050b-4076-89a0-97e065a0d9d8" />
+<img width="700" height="500" alt="5" src="https://github.com/user-attachments/assets/8e0a45bd-7574-4f7c-a533-a538cb85c224" />
+<img width="700" height="500" alt="6" src="https://github.com/user-attachments/assets/7f1d59f4-c569-4bd9-ad62-38656cb3c776" />
+<img width="700" height="500" alt="7" src="https://github.com/user-attachments/assets/f422bb18-ae29-46a8-b703-85116844f8dd" />
+<img width="700" height="500" alt="8" src="https://github.com/user-attachments/assets/0cc48168-0676-4837-b647-b7cff9555abd" />
 
 
 
